@@ -1,0 +1,17 @@
+{
+ "name": "Ferretería Máxima — Panel",
+ "short_name": "Panel Máxima",
+ "description": "Panel de gestión de Ferretería Máxima.",
+ "lang": "es-AR",
+ "id": "./",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#15213E",
+ "theme_color": "#15213E",
+ "icons": [
+  {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+  {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
+  {"src": "icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+ ]
+}
